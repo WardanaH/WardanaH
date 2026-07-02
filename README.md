@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a junior programmer with expertise in HTML, CSS, JavaScript, and native PHP, as well as a solid understanding of the Laravel framework. My experience includes participating in a major project called Matching Fund, which focused on empowering developing villages by building a waste bank application that played a crucial role in environmental management and improving community welfare. I have also completed an internship at a printing company, where I was entrusted to design and develop a complex transaction application, and carefully structured its business workflow to enhance the company's operational efficiency.<br><br>An interesting fact about me is that I tend to be reserved when meeting new people. However, once I get to know someone, I become highly enthusiastic and enjoy engaging in conversations and building friendships. This trait helps me maintain professionalism, while also enabling me to adapt easily and contribute positively within a team environment.<br><br>With practical experience in real-world projects and a strong grasp of web application development, I am confident in my ability to bring significant value to any professional challenge or opportunity
+Programmer dinamis dengan spesialisasi backend (Laravel, PHP, Rust, Java). Terbiasa dengan manajemen MySQL serta operasional MS Office.
 
 
 ## 🌐 Socials:
